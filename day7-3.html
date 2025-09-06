@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="myImage" src="image1.jpg" width="300">
+  <br>
+  <button onclick="changeImage()">Change Image</button>
+
+</body>
+<script>
+    const images = [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQv8hkwnXOcOkYxlVlE8r7d_TDKb9u-WqtBw&s",
+      "https://dims.apnews.com/dims4/default/ae83b4c/2147483647/strip/false/crop/2591x1727+0+0/resize/1486x990!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F2a%2F74%2F1606740ce71730625e7ec9dc37e2%2F7742bd4a0f7548328e4437c72ad1594f"
+    ];
+    let currentIndex = 0;
+
+    function changeImage() {
+      currentIndex = (currentIndex + 1) % images.length;
+      document.getElementById("myImage").src = images[currentIndex];
+    }
+
+</script>
+</html>
